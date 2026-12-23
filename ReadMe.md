@@ -1,112 +1,48 @@
-# 👋 Welcome to My Digital Playground!
+<a href="https://mashrafirahman.tech">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ghostmash05/ghostmash05/main/assets/banner-still.webp">
+    <img src="https://raw.githubusercontent.com/ghostmash05/ghostmash05/main/assets/banner.webp" width="100%" alt="Mashrafi Rahman. A portrait typeset from his own words, which switches between English, Bangla and code.">
+  </picture>
+</a>
 
-Hey there! I'm **Mashrafi Rahman**, a passionate Software Engineer from Dhaka, Bangladesh, with a laser focus on crafting seamless mobile experiences using Flutter. I thrive on turning code into innovative solutions that make life easier and more fun. Whether it's building cross-platform apps, diving into full-stack web dev, or experimenting with ML and game design, I'm all about pushing tech boundaries. Currently channeling my energy into Flutter mastery while exploring the vast tech universe – working on AI/ML, eager to collaborate on Flutter projects, honing advanced Python, and geeking out over HTML/CSS/PHP. Fun fact: I'm fascinated by space, time travel, and supernatural phenomena!
+I build mobile apps and run two software companies in Dhaka. Most of it started because some other software annoyed me.
 
-> "Code is like humor. When you have to explain it, it’s bad." – Cory House  
-> But don't worry, my code speaks for itself! 😎
+**[mashrafirahman.tech](https://mashrafirahman.tech)** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mashrafi-rahman/) &nbsp;·&nbsp; [X](https://x.com/ghostmash05) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/ghostmash05/) &nbsp;·&nbsp; [mashrafirahman.dev@gmail.com](mailto:mashrafirahman.dev@gmail.com)
 
----
+## What I'm building now
 
-## 🚀 Quick Stats Dashboard
-Here's a snapshot of my journey in numbers – because who doesn't love some quantifiable awesomeness?
+**[Echoed](https://echoed.gg)** is a Discord alternative with games built in, and no ads. I am the only developer on the mobile app: 64 screens and more than 4,000 automated tests. It has 20,000+ users across platforms, with no paid promotion.
 
-- **Personal Projects Built**: 10+ (From finance trackers to multiplayer games – variety is my spice!)
-- **Leadership Impact**: Improved workplace efficiency by 25% as President of SUB Computing Club
-- **Coding Streak Potential**: Always grinding – check my GitHub for the real deal!
-- **Tech Versatility Score**: 9/10 (Flutter expert, but dabble in everything from Unreal Engine to ML models)
-- **Global Reach**: Native Bengali speaker with advanced English – bridging cultures through code
+**[Ship That Code](https://shipthatcode.com)** makes you rebuild Redis, Git or a database from an empty file, and your code passes the tests or it doesn't. I made it with Rubaiyat Siam because I could follow any tutorial, then open an empty file and have no idea where line one goes. I am building its mobile app now, in Flutter.
 
-### GitHub Pulse
-![Mashrafi's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ghostmash05&show_icons=true&theme=radical&hide_border=true&include_all_commits=true)  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ghostmash05&layout=compact&theme=radical&hide_border=true)  
-![Streak Stats](https://github-readme-streak-stats.herokuapp.com/?user=ghostmash05&theme=radical&hide_border=true)
+**[QuantumByte Technologies](https://quantumbytetech.com)** is the software company I founded. Clients bring a problem, and we build the software for it.
 
----
+Echoed and Ship That Code are products of Echoed Labs LLC, which Rubaiyat and I co-founded.
 
-## 🛠️ My Tech Arsenal
-I'm a Flutter wizard at heart, but my toolkit spans frontend, backend, design, and beyond. Here's a creative breakdown:
+## Code you can read here
 
-| Skill Category | Tools & Tech | Proficiency |
-|---------------|-------------|-------------|
-| **Mobile Dev** | Flutter, Dart | ![Expert](https://img.shields.io/badge/Expert-★★★★★-blue?style=for-the-badge&logo=flutter&logoColor=white) |
-| **Web Dev** | React, Next.js, JavaScript | ![Advanced](https://img.shields.io/badge/Advanced-★★★★☆-green?style=for-the-badge&logo=react&logoColor=white) |
-| **Backend & DB** | Firebase (NoSQL), MySQL, Python | ![Solid](https://img.shields.io/badge/Solid-★★★☆☆-yellow?style=for-the-badge&logo=firebase&logoColor=white) |
-| **Game Design** | Unreal Engine Level Design | ![Enthusiast](https://img.shields.io/badge/Enthusiast-★★★☆☆-purple?style=for-the-badge&logo=unrealengine&logoColor=white) |
-| **Design & Tools** | Figma (UI/UX), Adobe Illustrator, Git/GitHub | ![Creative](https://img.shields.io/badge/Creative-★★★★☆-orange?style=for-the-badge&logo=figma&logoColor=white) |
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| [Agora live stream module](https://github.com/ghostmash05/AgoraLiveStream_Flutter) | Live streaming for Flutter, for both the broadcaster and the audience. My most starred repository. | Flutter |
+| [DaVinci Resolve MCP](https://github.com/ghostmash05/davinci-resolve-mcp) | The free version of DaVinci Resolve has no scripting API. So this one looks at the screen, moves the mouse and lets Claude do the editing. | Python |
+| [ByteVoice Bangla](https://github.com/ghostmash05/bytevoice-bangla-demo) | A receptionist that speaks Bangla and books appointments. The clinic in the demo does not exist. | Python, LiveKit |
+| [GitHub Mini](https://github.com/ghostmash05/github_mini) | GitHub on a phone. What you have already opened still works offline. | Flutter |
+| [Disease detection](https://github.com/ghostmash05/multiple-disease-detection) | Takes the numbers from a blood test and estimates how likely some conditions are. A learning project, not medical advice. | Next.js, Python, XGBoost |
+| [University blood bank](https://github.com/ghostmash05/BBSUB) | Helps students find a blood donor among the people they already study with. | PHP, MySQL |
 
-📱 Flutter | 🌐 React | 🐍 Python | 🎮 Unreal | 🔥 Firebase
+Still to come: **Wield**, 119 small tools in one app, built to work offline. I plan to open source it.
 
----
+## What I work with
 
-## 🎨 Visual Tech Stack
-Here’s a snapshot of my favorite tools & frameworks in one glance:  
+| | |
+| :-- | :-- |
+| **Mobile** | Flutter, Dart, Kotlin |
+| **Web** | TypeScript, React, Next.js, Node.js |
+| **Data** | PostgreSQL, MySQL, Firebase |
+| **Real time** | LiveKit, Agora |
 
-<p align="center">
-  <!-- Mobile & Web -->
-  <img src="https://skillicons.dev/icons?i=flutter,dart,react,nextjs,js,ts,html,css" />
-  <br/>
-  <!-- Backend & DB -->
-  <img src="https://skillicons.dev/icons?i=firebase,mysql,python,nodejs" />
-  <br/>
-  <!-- Design & Tools -->
-  <img src="https://skillicons.dev/icons?i=figma,ai,git,github,unreal" />
-</p>
+## Also me
 
----
+Space, time travel and the supernatural fascinate me. My username is ghostmash, so at least I am consistent.
 
-## 🌟 Featured Projects
-I've built a diverse portfolio, but as a Flutter devotee, I shine brightest in mobile apps. Each project is a story of problem-solving and creativity. Check out my public repos below, with more coming soon!
-
-1. **TakaMatters** - Personal finance tracker app. Track expenses like a pro! (Available on Google Play) 💰  
-   *Tech: Flutter, Dart, Firebase*  
-
-2. **Mission Conquest** - 3D online multiplayer shooter game. Epic battles in virtual worlds! 🎮  
-   *Tech: Unreal Engine, Multiplayer Networking*  
-
-3. **Pixel Post** - Create, customize, and display LED billboard-style messages. Light up your words! (Available on Google Play) ✨  
-   *Tech: Kotlin, Android*  
-
-4. **SoundZen** - Minimalistic music player for clean interface lovers. Zen vibes only! 🎵  
-   *Tech: Flutter, Dart*  
-
-5. **AutoParts Hub** - E-commerce marketplace for car and bike spare parts. Shop smart! 🛒  
-   *Tech: Flutter, Dart*  
-
-6. **BBSUB** - Blood donors information database website. Saving lives through data! 🩸  
-   *Tech: Full-Stack Web, MySQL*  
-
-7. **Mask Detector** - ML-based software to detect masks. Pandemic-era innovation! 😷  
-   *Tech: Python, Machine Learning*  
-
-8. **Nike Demo Webstore** - Stylish demo site showcasing Nike shoes. E-commerce flair! 👟  
-   *Tech: React, UI/UX Design*  
-
-9. **Multiple Disease Detection** - Web app using XGBoost for disease prediction. Health tech hero! 🩺  
-   *Tech: Python(Flusk), ML Models, Next Js*  
-   *[Repo: multiple-disease-detection](https://github.com/ghostmash05/multiple-disease-detection)* (TypeScript)  
-
-10. **Matrix Jobs** - Mock job board for UI/UX showcase. Perfecting the job hunt experience! 💼  
-    *Tech: Next.js, Figma Designs*  
-
-Want to collaborate? Fork a repo or drop a star! ⭐
-
----
-
-## 🌍 Languages & More
-- **Bengali**: Native – My roots run deep! 🇧🇩  
-- **English**: Advanced – Communicating code worldwide! 🌐  
-
----
-
-## 📬 Get in Touch
-Let's connect and build something awesome!  
-- **Email**: mjs80116@gmail.com  
-- **LinkedIn**: [linkedin.com/in/mashrafi-rahman](https://linkedin.com/in/mashrafi-rahman)   
-- **Location**: Dhaka, Bangladesh
-
-Feel free to reach out for Flutter gigs, tech chats, or just to say hi! 🚀
-
----
-
-*Last Updated: December, 2025*  
-*Powered by passion, coffee, and endless curiosity.* ☕
+My thesis was a multiplayer shooter. One of the people I built it with is now my co-founder.
