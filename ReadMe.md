@@ -21,25 +21,32 @@ Echoed and Ship That Code are products of Echoed Labs LLC, which Rubaiyat and I 
 
 ## Code you can read here
 
-| Project | What it does | Built with |
-| :-- | :-- | :-- |
-| [Agora live stream module](https://github.com/ghostmash05/AgoraLiveStream_Flutter) | Live streaming for Flutter, for both the broadcaster and the audience. My most starred repository. | Flutter |
-| [DaVinci Resolve MCP](https://github.com/ghostmash05/davinci-resolve-mcp) | The free version of DaVinci Resolve has no scripting API. So this one looks at the screen, moves the mouse and lets Claude do the editing. | Python |
-| [ByteVoice Bangla](https://github.com/ghostmash05/bytevoice-bangla-demo) | A receptionist that speaks Bangla and books appointments. The clinic in the demo does not exist. | Python, LiveKit |
-| [GitHub Mini](https://github.com/ghostmash05/github_mini) | GitHub on a phone. What you have already opened still works offline. | Flutter |
-| [Disease detection](https://github.com/ghostmash05/multiple-disease-detection) | Takes the numbers from a blood test and estimates how likely some conditions are. A learning project, not medical advice. | Next.js, Python, XGBoost |
-| [University blood bank](https://github.com/ghostmash05/BBSUB) | Helps students find a blood donor among the people they already study with. | PHP, MySQL |
+**[Agora live stream module](https://github.com/ghostmash05/AgoraLiveStream_Flutter)** &nbsp;`Flutter`<br>
+Live streaming for Flutter, for both the broadcaster and the audience. My most starred repository.
+
+**[DaVinci Resolve MCP](https://github.com/ghostmash05/davinci-resolve-mcp)** &nbsp;`Python`<br>
+The free version of DaVinci Resolve has no scripting API. So this one looks at the screen, moves the mouse and lets Claude do the editing.
+
+**[ByteVoice Bangla](https://github.com/ghostmash05/bytevoice-bangla-demo)** &nbsp;`Python` `LiveKit`<br>
+A receptionist that speaks Bangla and books appointments. The clinic in the demo does not exist.
+
+**[GitHub Mini](https://github.com/ghostmash05/github_mini)** &nbsp;`Flutter`<br>
+GitHub on a phone. What you have already opened still works offline.
+
+**[Disease detection](https://github.com/ghostmash05/multiple-disease-detection)** &nbsp;`Next.js` `Python` `XGBoost`<br>
+Takes the numbers from a blood test and estimates how likely some conditions are. A learning project, not medical advice.
+
+**[University blood bank](https://github.com/ghostmash05/BBSUB)** &nbsp;`PHP` `MySQL`<br>
+Helps students find a blood donor among the people they already study with.
 
 Still to come: **Wield**, 119 small tools in one app, built to work offline. I plan to open source it.
 
 ## What I work with
 
-| | |
-| :-- | :-- |
-| **Mobile** | Flutter, Dart, Kotlin |
-| **Web** | TypeScript, React, Next.js, Node.js |
-| **Data** | PostgreSQL, MySQL, Firebase |
-| **Real time** | LiveKit, Agora |
+**Mobile** &nbsp;`Flutter` `Dart` `Kotlin`<br>
+**Web** &nbsp;`TypeScript` `React` `Next.js` `Node.js`<br>
+**Data** &nbsp;`PostgreSQL` `MySQL` `Firebase`<br>
+**Real time** &nbsp;`LiveKit` `Agora`
 
 ## Also me
 
