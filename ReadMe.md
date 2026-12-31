@@ -48,10 +48,10 @@ Clients bring problems. I plan the work, lead the company and still write code. 
 A few smaller things, all with source code. Pick a light.
 
 <p align="center">
-  <a href="https://github.com/ghostmash05/AgoraLiveStream_Flutter"><img src="assets/cinema/agora.svg" width="49%" alt="Agora live stream module: Flutter broadcaster and viewer interfaces"></a>
-  <a href="https://github.com/ghostmash05/github_mini"><img src="assets/cinema/github-mini.svg" width="49%" alt="GitHub Mini: Flutter app with offline caching"></a>
-  <a href="https://github.com/ghostmash05/bytevoice-bangla-demo"><img src="assets/cinema/bytevoice.svg" width="49%" alt="ByteVoice Bangla: LiveKit voice AI receptionist for a fictional clinic"></a>
-  <a href="https://github.com/ghostmash05/davinci-resolve-mcp"><img src="assets/cinema/resolve.svg" width="49%" alt="DaVinci Resolve MCP: Python UI automation for the editor"></a>
+  <a href="https://github.com/ghostmash05/AgoraLiveStream_Flutter"><img src="assets/cinema/agora-card.svg" width="49%" alt="Agora live stream module: Flutter broadcaster and viewer interfaces"></a>
+  <a href="https://github.com/ghostmash05/github_mini"><img src="assets/cinema/github-mini-card.svg" width="49%" alt="GitHub Mini: Flutter app with offline caching"></a>
+  <a href="https://github.com/ghostmash05/bytevoice-bangla-demo"><img src="assets/cinema/bytevoice-card.svg" width="49%" alt="ByteVoice Bangla: LiveKit voice AI receptionist for a fictional clinic"></a>
+  <a href="https://github.com/ghostmash05/davinci-resolve-mcp"><img src="assets/cinema/resolve-card.svg" width="49%" alt="DaVinci Resolve MCP: Python UI automation for the editor"></a>
 </p>
 
 [Agora Live Stream](https://github.com/ghostmash05/AgoraLiveStream_Flutter) · [GitHub Mini](https://github.com/ghostmash05/github_mini) · [ByteVoice Bangla](https://github.com/ghostmash05/bytevoice-bangla-demo) · [Resolve MCP](https://github.com/ghostmash05/davinci-resolve-mcp)
