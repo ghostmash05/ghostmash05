@@ -1,114 +1,74 @@
 <a href="https://mashrafirahman.tech">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-still.webp">
-    <img src="assets/banner.webp" width="100%" alt="Mashrafi Rahman, illustrated with words in English, Bangla and code.">
-  </picture>
+  <img src="assets/cinema/opening.svg" width="100%" alt="Mashrafi Rahman, software engineer in Dhaka. His portrait turns into place above dark water. I make software I wish already existed.">
 </a>
 
-I’m Mash. I build mobile apps, co-founded a software company in the US, and started another in Bangladesh.
+I build mobile apps and run two software companies, one in the US and one in Bangladesh. My favorite projects start with a problem that refuses to go away.
 
-I like making things I wish already existed.
+[The full experience ↗](https://mashrafirahman.tech) · [CV ↗](https://mashrafirahman.tech/Mashrafi-Rahman-CV.pdf) · [LinkedIn ↗](https://www.linkedin.com/in/mashrafi-rahman/) · [Contact ↗](mailto:mashrafirahman.dev@gmail.com)
 
-[Website](https://mashrafirahman.tech) · [CV](https://mashrafirahman.tech/Mashrafi-Rahman-CV.pdf) · [LinkedIn](https://www.linkedin.com/in/mashrafi-rahman/)
+## Echoed
 
----
+<a href="https://echoed.gg"><img src="assets/cinema/echoed.svg" width="100%" alt="Echoed. Pull up a chair. An illuminated screen in a dark room, surrounded by chairs and a chessboard. 20,000+ users across platforms."></a>
 
-## 01 / A place for your people
+A place for friends to talk and play, without ads. On one night in July 2026, thousands of people arrived and the servers could barely keep up.
 
-<a href="https://echoed.gg">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/echoed-still.webp">
-    <img src="assets/echoed.webp" width="420" alt="Echoed: chat without ads, with a game of Connect Four.">
-  </picture>
-</a>
+I co-founded Echoed Labs LLC and am the sole developer of its mobile app. I own development, testing and publishing for Android and iOS: **64 screens · 4,000+ automated tests**.
 
-**Echoed** is where friends can talk, call and play together.
-
-I'm its only mobile developer. I build, test and publish the app for iOS and Android.
-
-20,000+ users across platforms · 64 mobile screens · 4,000+ automated tests
-
-[Visit Echoed](https://echoed.gg) · [App Store](https://apps.apple.com/us/app/echoed/id6763378687) · [Google Play](https://play.google.com/store/apps/details?id=com.echoed.gg)
+[Product ↗](https://echoed.gg) · [App Store ↗](https://apps.apple.com/us/app/echoed/id6763378687) · [Google Play ↗](https://play.google.com/store/apps/details?id=com.echoed.gg)
 
 <details>
-<summary>The night everything went wrong</summary>
+<summary>The night the servers fell over</summary>
 
-On 31 July 2026, sign-ups started arriving faster than our infrastructure could keep up. Thousands of people came, largely from a country we had never marketed to. I barely slept. I'd still do it again.
+31 July 2026. We were about to sign off when the sign-ups began. Most of those new users came from Russia, a country where we had never marketed. Our resources ran short and I didn't sleep. It is still my favorite night of building software.
 
-[What I wrote that week](https://x.com/ghostmash05/status/2083471833907830818)
+[What I wrote that week ↗](https://x.com/ghostmash05/status/2083471833907830818)
 
 </details>
 
-## 02 / Start with an empty file
+## Ship That Code
 
-<a href="https://shipthatcode.com">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/ship-that-code-still.webp">
-    <img src="assets/ship-that-code.webp" width="420" alt="Ship That Code: code passing automated tests.">
-  </picture>
-</a>
+<a href="https://shipthatcode.com"><img src="assets/cinema/ship.svg" width="100%" alt="Ship That Code. Start with an empty file. A clock movement assembled from individual gears. 179 courses."></a>
 
-**Ship That Code** teaches engineering by rebuilding real systems. You write the code, run tests, and find out where your understanding breaks.
+Instead of following another tutorial, rebuild something real: Redis, Git, a database. Write code, run the tests, and figure out why they fail.
 
-I'm bringing the editor and real-time test feedback to phones with Flutter.
+I'm building the Flutter mobile experience, including the editor and live test results on a phone.
 
-[Visit Ship That Code](https://shipthatcode.com) · [Google Play](https://play.google.com/store/apps/details?id=com.shipthatcode.app) · [Launch on Hacker News](https://news.ycombinator.com/item?id=48871973)
+[Product ↗](https://shipthatcode.com) · [Google Play ↗](https://play.google.com/store/apps/details?id=com.shipthatcode.app) · [Launch on Hacker News ↗](https://news.ycombinator.com/item?id=48871973)
 
-## 03 / From someone else's problem
+## QuantumByte Technologies
 
-<a href="https://quantumbytetech.com">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/quantumbyte-still.webp">
-    <img src="assets/quantumbyte.webp" width="420" alt="QuantumByte Technologies: scope, design, build and ship.">
-  </picture>
-</a>
+<a href="https://quantumbytetech.com"><img src="assets/cinema/quantumbyte.svg" width="100%" alt="QuantumByte Technologies. Same planet, different hours. Four illuminated discs reflected in dark water, representing Dhaka, London, New York and Sydney."></a>
 
-I founded **QuantumByte Technologies** in Bangladesh to turn client problems into working software.
+Clients bring problems. I plan the work, lead the company and still write code. I built Onayas's Android payment app using Flutter and Kotlin, and the system our agency uses to manage its own projects.
 
-I built Onayas's Android payment app with Flutter and native Kotlin, and the internal system our agency uses to manage its work.
+[Company ↗](https://quantumbytetech.com) · [Onayas ↗](https://onayas.com)
 
-[Explore QuantumByte](https://quantumbytetech.com)
+## The workbench
 
-## 04 / Smaller things
+A few smaller things, all with source code. Pick a light.
 
-Things I made when existing software got in the way.
+<p align="center">
+  <a href="https://github.com/ghostmash05/AgoraLiveStream_Flutter"><img src="assets/cinema/agora.svg" width="49%" alt="Agora live stream module: Flutter broadcaster and viewer interfaces"></a>
+  <a href="https://github.com/ghostmash05/github_mini"><img src="assets/cinema/github-mini.svg" width="49%" alt="GitHub Mini: Flutter app with offline caching"></a>
+  <a href="https://github.com/ghostmash05/bytevoice-bangla-demo"><img src="assets/cinema/bytevoice.svg" width="49%" alt="ByteVoice Bangla: LiveKit voice AI receptionist for a fictional clinic"></a>
+  <a href="https://github.com/ghostmash05/davinci-resolve-mcp"><img src="assets/cinema/resolve.svg" width="49%" alt="DaVinci Resolve MCP: Python UI automation for the editor"></a>
+</p>
 
-| Project | What I built |
-| --- | --- |
-| [Agora live stream module](https://github.com/ghostmash05/AgoraLiveStream_Flutter) | Flutter broadcaster and viewer interfaces for real-time audio/video |
-| [GitHub Mini](https://github.com/ghostmash05/github_mini) | A GitHub client that makes previously loaded content available offline |
-| [ByteVoice Bangla](https://github.com/ghostmash05/bytevoice-bangla-demo) | A LiveKit voice receptionist that speaks Bangla and handles appointment changes in a fictional clinic |
-| [DaVinci Resolve MCP](https://github.com/ghostmash05/davinci-resolve-mcp) | A Python MCP server that controls the video editor through its interface |
+[Agora Live Stream](https://github.com/ghostmash05/AgoraLiveStream_Flutter) · [GitHub Mini](https://github.com/ghostmash05/github_mini) · [ByteVoice Bangla](https://github.com/ghostmash05/bytevoice-bangla-demo) · [Resolve MCP](https://github.com/ghostmash05/davinci-resolve-mcp)
 
-<a href="https://github.com/ghostmash05/davinci-resolve-mcp">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/resolve-still.webp">
-    <img src="assets/resolve.webp" width="420" alt="A pointer making an edit in DaVinci Resolve.">
-  </picture>
-</a>
+Still in the works: Wield, 119 small offline tools. [All public repositories ↗](https://github.com/ghostmash05?tab=repositories)
 
-Still in the works: Wield, a collection of 119 offline tools.
+**Mobile** Flutter · Dart · Kotlin  
+**Real time** LiveKit · Agora  
+**Web** TypeScript · React · Next.js · Node.js  
+**Data** PostgreSQL · Firebase · MySQL
 
-[All public repositories](https://github.com/ghostmash05?tab=repositories)
+## So far
 
----
+<a href="https://mashrafirahman.tech/#story"><img src="assets/cinema/filmstrip.svg" width="100%" alt="Film strip: university CSE Fest in 2023, club leadership in 2024, graduation in 2025, and an empty frame for what comes next."></a>
 
-## What I work with
+I studied computer science in Dhaka. I helped run the computing club, designed levels for a multiplayer shooter for my thesis, and graduated in 2025.
 
-**Mobile** · Flutter, Dart, Kotlin  
-**Real time** · LiveKit, Agora  
-**Web** · TypeScript, React, Next.js, Node.js  
-**Data** · PostgreSQL, MySQL, Firebase
+I'm interested in the whole problem now: what is worth building, how to make it work, and how to make it matter.
 
-<details>
-<summary>Why ghostmash?</summary>
-
-Space, time travel, and supernatural stories have always fascinated me. Some interests don't change.
-
-</details>
-
-## The next frame is open
-
-Tell me what you wish someone would build.
-
-[mashrafirahman.tech](https://mashrafirahman.tech) · [LinkedIn](https://www.linkedin.com/in/mashrafi-rahman/) · [X](https://x.com/ghostmash05) · [Email](mailto:mashrafirahman.dev@gmail.com)
+[Website ↗](https://mashrafirahman.tech) · [GitHub ↗](https://github.com/ghostmash05) · [X ↗](https://x.com/ghostmash05) · [Email ↗](mailto:mashrafirahman.dev@gmail.com)
