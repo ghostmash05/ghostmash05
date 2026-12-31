@@ -2,9 +2,18 @@
 
 I build mobile apps and run two software companies, one in the US and one in Bangladesh. My favorite projects start with a problem that refuses to go away.
 
-[Portfolio ↗](https://mashrafirahman.tech) · [CV ↗](https://mashrafirahman.tech/Mashrafi-Rahman-CV.pdf) · [LinkedIn ↗](https://www.linkedin.com/in/mashrafi-rahman/) · [Contact ↗](mailto:mashrafirahman.dev@gmail.com)
+<p>
+  <a href="https://mashrafirahman.tech"><img src="assets/comic/links/portfolio.svg" width="141" height="46" alt="Portfolio website"></a>
+  <a href="https://mashrafirahman.tech/Mashrafi-Rahman-CV.pdf"><img src="assets/comic/links/cv.svg" width="86" height="46" alt="Download CV"></a>
+  <a href="https://www.linkedin.com/in/mashrafi-rahman/"><img src="assets/comic/links/linkedin.svg" width="132" height="46" alt="LinkedIn profile"></a>
+  <a href="mailto:mashrafirahman.dev@gmail.com"><img src="assets/comic/links/contact.svg" width="123" height="46" alt="Contact Mashrafi"></a>
+</p>
 
-[01 / Echoed](#echoed) · [02 / Ship That Code](#ship-that-code) · [03 / QuantumByte](#quantumbyte-technologies)
+<p>
+  <a href="#echoed"><img src="assets/comic/links/jump-echoed.svg" width="154" height="46" alt="Jump to Echoed"></a>
+  <a href="#ship-that-code"><img src="assets/comic/links/jump-ship.svg" width="223" height="46" alt="Jump to Ship That Code"></a>
+  <a href="#quantumbyte-technologies"><img src="assets/comic/links/jump-quantum.svg" width="194" height="46" alt="Jump to QuantumByte"></a>
+</p>
 
 ## Echoed
 
@@ -14,14 +23,20 @@ A place for friends to talk and play, without ads. On one night in July 2026, th
 
 I co-founded Echoed Labs LLC and am the sole developer of its mobile app. I own development, testing and publishing for Android and iOS: **64 screens · 4,000+ automated tests**.
 
-[Product ↗](https://echoed.gg) · [App Store ↗](https://apps.apple.com/us/app/echoed/id6763378687) · [Google Play ↗](https://play.google.com/store/apps/details?id=com.echoed.gg)
+<p>
+  <a href="https://echoed.gg"><img src="assets/comic/links/product.svg" width="123" height="46" alt="Echoed product website"></a>
+  <a href="https://apps.apple.com/us/app/echoed/id6763378687"><img src="assets/comic/links/appstore.svg" width="141" height="46" alt="Echoed on App Store"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.echoed.gg"><img src="assets/comic/links/googleplay.svg" width="160" height="46" alt="Echoed on Google Play"></a>
+</p>
 
 <details>
 <summary>The night the servers fell over</summary>
 
 31 July 2026. We were about to sign off when the sign-ups began. Most of those new users came from Russia, a country where we had never marketed. Our resources ran short and I didn't sleep. It is still my favorite night of building software.
 
-[What I wrote that week ↗](https://x.com/ghostmash05/status/2083471833907830818)
+<p>
+  <a href="https://x.com/ghostmash05/status/2083471833907830818"><img src="assets/comic/links/post.svg" width="180" height="46" alt="Read the post about Echoed's growth"></a>
+</p>
 
 </details>
 
@@ -33,7 +48,11 @@ Instead of following another tutorial, rebuild something real: Redis, Git, a dat
 
 I'm building the Flutter mobile experience, including the editor and live test results on a phone.
 
-[Product ↗](https://shipthatcode.com) · [Google Play ↗](https://play.google.com/store/apps/details?id=com.shipthatcode.app) · [Launch on Hacker News ↗](https://news.ycombinator.com/item?id=48871973)
+<p>
+  <a href="https://shipthatcode.com"><img src="assets/comic/links/product.svg" width="123" height="46" alt="Ship That Code product website"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.shipthatcode.app"><img src="assets/comic/links/googleplay.svg" width="160" height="46" alt="Ship That Code on Google Play"></a>
+  <a href="https://news.ycombinator.com/item?id=48871973"><img src="assets/comic/links/hacker-news.svg" width="173" height="46" alt="Ship That Code launch on Hacker News"></a>
+</p>
 
 ## QuantumByte Technologies
 
@@ -41,7 +60,10 @@ I'm building the Flutter mobile experience, including the editor and live test r
 
 Clients bring problems. I plan the work, lead the company and still write code. I built Onayas's Android payment app using Flutter and Kotlin, and the system our agency uses to manage its own projects.
 
-[Company ↗](https://quantumbytetech.com) · [Onayas ↗](https://onayas.com)
+<p>
+  <a href="https://quantumbytetech.com"><img src="assets/comic/links/company.svg" width="123" height="46" alt="QuantumByte company website"></a>
+  <a href="https://onayas.com"><img src="assets/comic/links/onayas.svg" width="114" height="46" alt="Onayas product website"></a>
+</p>
 
 ## What I work with
 
@@ -59,4 +81,9 @@ Clients bring problems. I plan the work, lead the company and still write code. 
 
 **What should exist next?** Tell me.
 
-[Website ↗](https://mashrafirahman.tech) · [LinkedIn ↗](https://www.linkedin.com/in/mashrafi-rahman/) · [X ↗](https://x.com/ghostmash05) · [Email ↗](mailto:mashrafirahman.dev@gmail.com)
+<p>
+  <a href="https://mashrafirahman.tech"><img src="assets/comic/links/portfolio.svg" width="141" height="46" alt="Portfolio website"></a>
+  <a href="https://www.linkedin.com/in/mashrafi-rahman/"><img src="assets/comic/links/linkedin.svg" width="132" height="46" alt="LinkedIn profile"></a>
+  <a href="https://x.com/ghostmash05"><img src="assets/comic/links/x.svg" width="191" height="46" alt="Mashrafi on X"></a>
+  <a href="mailto:mashrafirahman.dev@gmail.com"><img src="assets/comic/links/contact.svg" width="123" height="46" alt="Email Mashrafi"></a>
+</p>
