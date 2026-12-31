@@ -43,20 +43,7 @@ Clients bring problems. I plan the work, lead the company and still write code. 
 
 [Company ↗](https://quantumbytetech.com) · [Onayas ↗](https://onayas.com)
 
-## The workbench
-
-A few smaller things, all with source code. Pick a light.
-
-<p align="center">
-  <a href="https://github.com/ghostmash05/AgoraLiveStream_Flutter"><img src="assets/cinema/agora-card.svg" width="49%" alt="Agora live stream module: Flutter broadcaster and viewer interfaces"></a>
-  <a href="https://github.com/ghostmash05/github_mini"><img src="assets/cinema/github-mini-card.svg" width="49%" alt="GitHub Mini: Flutter app with offline caching"></a>
-  <a href="https://github.com/ghostmash05/bytevoice-bangla-demo"><img src="assets/cinema/bytevoice-card.svg" width="49%" alt="ByteVoice Bangla: LiveKit voice AI receptionist for a fictional clinic"></a>
-  <a href="https://github.com/ghostmash05/davinci-resolve-mcp"><img src="assets/cinema/resolve-card.svg" width="49%" alt="DaVinci Resolve MCP: Python UI automation for the editor"></a>
-</p>
-
-[Agora Live Stream](https://github.com/ghostmash05/AgoraLiveStream_Flutter) · [GitHub Mini](https://github.com/ghostmash05/github_mini) · [ByteVoice Bangla](https://github.com/ghostmash05/bytevoice-bangla-demo) · [Resolve MCP](https://github.com/ghostmash05/davinci-resolve-mcp)
-
-Still in the works: Wield, 119 small offline tools. [All public repositories ↗](https://github.com/ghostmash05?tab=repositories)
+## What I work with
 
 **Mobile** Flutter · Dart · Kotlin  
 **Real time** LiveKit · Agora  
@@ -65,7 +52,7 @@ Still in the works: Wield, 119 small offline tools. [All public repositories ↗
 
 ## So far
 
-<a href="https://mashrafirahman.tech/#story"><img src="assets/cinema/filmstrip.svg" width="100%" alt="Film strip: university CSE Fest in 2023, club leadership in 2024, graduation in 2025, and an empty frame for what comes next."></a>
+<a href="https://mashrafirahman.tech/#story"><img src="assets/cinema/filmstrip-reframed.svg" width="100%" alt="Film strip: university CSE Fest in 2023, club leadership in 2024, graduation in 2025, and an empty frame for what comes next."></a>
 
 I studied computer science in Dhaka. I helped run the computing club, designed levels for a multiplayer shooter for my thesis, and graduated in 2025.
 
