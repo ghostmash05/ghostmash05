@@ -1,92 +1,89 @@
-<a href="https://mashrafirahman.tech"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ghostmash05/ghostmash05/main/assets/banner-still.webp"><img src="https://raw.githubusercontent.com/ghostmash05/ghostmash05/main/assets/banner.webp" width="100%" alt="Mashrafi Rahman. If it annoys me enough, I build my own. Beside it, a portrait made of my own words in English, Bangla and code."></picture></a>
+<a href="https://mashrafirahman.tech"><img src="assets/comic/masthead-portrait.svg" width="100%" alt="Mashrafi Rahman. Illustrated comic-print portrait. Software engineer, Flutter and real-time systems. Ghostmash05. Build, test, ship."></a>
 
-Hello, I'm Mash. Here is what has annoyed me so far, and what I did about it. Click one.
+I build mobile apps and run two software companies, one in the US and one in Bangladesh. My favorite projects start with a problem that refuses to go away.
 
-<a href="https://echoed.gg"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ghostmash05/ghostmash05/main/assets/echoed-still.webp"><img src="https://raw.githubusercontent.com/ghostmash05/ghostmash05/main/assets/echoed.webp" width="420" alt="Chat apps full of ads, crossed out. Echoed, with a game of Connect Four being won."></picture></a> <a href="https://shipthatcode.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ghostmash05/ghostmash05/main/assets/ship-that-code-still.webp"><img src="https://raw.githubusercontent.com/ghostmash05/ghostmash05/main/assets/ship-that-code.webp" width="420" alt="Tutorials that only feel like learning, crossed out. Ship That Code, with a few lines of Python passing three tests."></picture></a> <a href="https://quantumbytetech.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ghostmash05/ghostmash05/main/assets/quantumbyte-still.webp"><img src="https://raw.githubusercontent.com/ghostmash05/ghostmash05/main/assets/quantumbyte.webp" width="420" alt="Whatever annoys my clients, crossed out. QuantumByte Technologies: scope, design, build, ship."></picture></a> <a href="https://github.com/ghostmash05/davinci-resolve-mcp"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/ghostmash05/ghostmash05/main/assets/resolve-still.webp"><img src="https://raw.githubusercontent.com/ghostmash05/ghostmash05/main/assets/resolve.webp" width="420" alt="A video editor that locks its API, crossed out. DaVinci Resolve MCP, with a pointer cutting a clip by itself."></picture></a>
+<p>
+  <a href="https://mashrafirahman.tech"><img src="assets/comic/links/portfolio-type.svg" width="165" height="46" alt="Portfolio website"></a>
+  <a href="https://mashrafirahman.tech/Mashrafi-Rahman-CV.pdf"><img src="assets/comic/links/cv-type.svg" width="110" height="46" alt="Download CV"></a>
+  <a href="https://www.linkedin.com/in/mashrafi-rahman/"><img src="assets/comic/links/linkedin-type.svg" width="156" height="46" alt="LinkedIn profile"></a>
+  <a href="mailto:mashrafirahman.dev@gmail.com"><img src="assets/comic/links/contact-type.svg" width="147" height="46" alt="Contact Mashrafi"></a>
+</p>
 
-## Ask me something
+<p>
+  <a href="#echoed"><img src="assets/comic/links/jump-echoed-type.svg" width="178" height="46" alt="Jump to Echoed"></a>
+  <a href="#ship-that-code"><img src="assets/comic/links/jump-ship-type.svg" width="247" height="46" alt="Jump to Ship That Code"></a>
+  <a href="#quantumbyte-technologies"><img src="assets/comic/links/jump-quantum-type.svg" width="218" height="46" alt="Jump to QuantumByte"></a>
+</p>
 
-<details open>
-<summary><b>What was your best night building anything?</b></summary>
-<br>
+## Echoed
 
-31 July 2026. We were about to sign off when signups just started arriving on Echoed. Thousands of them, mostly from Russia, a country none of us have been to and never marketed in. Production went berserk, resources ran dry as a desert, and I didn’t sleep.
+<a href="https://echoed.gg"><img src="assets/comic/echoed.svg" width="100%" alt="Echoed. We were about to sign off, then the internet showed up. Chat, voice, games. 20,000+ users across platforms."></a>
 
-[I wrote about it that week.](https://x.com/ghostmash05/status/2083471833907830818)
+A place for friends to talk and play, without ads. On one night in July 2026, thousands of people arrived and the servers could barely keep up.
 
-</details>
+I co-founded Echoed Labs LLC and am the sole developer of its mobile app. I own development, testing and publishing for Android and iOS: **64 screens · 4,000+ automated tests**.
 
-<details>
-<summary><b>And the bad ones?</b></summary>
-<br>
-
-There were a lot of times when we thought we should give up on Echoed and move on to other projects. Sometimes it was a single bug that I could not solve for far too long. Sometimes it was automated bot attacks.
-
-<s>Give up</s><br>
-<s>Move on to another project</s><br>
-**Keep building**
-
-</details>
-
-<details>
-<summary><b>What do you actually do at Echoed?</b></summary>
-<br>
-
-I am the only developer on the mobile app: 64 screens and more than 4,000 automated tests, on both the App Store and Google Play. Echoed has 20,000+ users across platforms, with no paid promotion.
-
-Rubaiyat Siam and I co-founded the company behind it, Echoed Labs LLC. We were on the same thesis team first.
-
-</details>
+<p>
+  <a href="https://echoed.gg"><img src="assets/comic/links/product-type.svg" width="147" height="46" alt="Echoed product website"></a>
+  <a href="https://apps.apple.com/us/app/echoed/id6763378687"><img src="assets/comic/links/appstore-type.svg" width="165" height="46" alt="Echoed on App Store"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.echoed.gg"><img src="assets/comic/links/googleplay-type.svg" width="184" height="46" alt="Echoed on Google Play"></a>
+</p>
 
 <details>
-<summary><b>What was the thesis?</b></summary>
-<br>
+<summary>The night the servers fell over</summary>
 
-A multiplayer shooter. I designed the levels in Unreal Engine. Yes, that counts as computer science.
+31 July 2026. We were about to sign off when the sign-ups began. Most of those new users came from Russia, a country where we had never marketed. Our resources ran short and I didn't sleep. It is still my favorite night of building software.
+
+<p>
+  <a href="https://x.com/ghostmash05/status/2083471833907830818"><img src="assets/comic/links/post-type.svg" width="204" height="46" alt="Read the post about Echoed's growth"></a>
+</p>
 
 </details>
+
+## Ship That Code
+
+<a href="https://shipthatcode.com"><img src="assets/comic/ship-that-code.svg" width="100%" alt="Ship That Code. Write, run, repeat. 179 courses on rebuilding real systems."></a>
+
+Instead of following another tutorial, rebuild something real: Redis, Git, a database. Write code, run the tests, and figure out why they fail.
+
+I'm building the Flutter mobile experience, including the editor and live test results on a phone.
+
+<p>
+  <a href="https://shipthatcode.com"><img src="assets/comic/links/product-type.svg" width="147" height="46" alt="Ship That Code product website"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.shipthatcode.app"><img src="assets/comic/links/googleplay-type.svg" width="184" height="46" alt="Ship That Code on Google Play"></a>
+  <a href="https://news.ycombinator.com/item?id=48871973"><img src="assets/comic/links/hacker-news-type.svg" width="197" height="46" alt="Ship That Code launch on Hacker News"></a>
+</p>
+
+## QuantumByte Technologies
+
+<a href="https://quantumbytetech.com"><img src="assets/comic/quantumbyte.svg" width="100%" alt="QuantumByte Technologies. Same planet, different hours. Building software from Dhaka for clients in Bangladesh, the UK, the US and Australia."></a>
+
+Clients bring problems. I plan the work, lead the company and still write code. I built Onayas's Android payment app using Flutter and Kotlin, and the system our agency uses to manage its own projects.
+
+<p>
+  <a href="https://quantumbytetech.com"><img src="assets/comic/links/company-type.svg" width="147" height="46" alt="QuantumByte company website"></a>
+  <a href="https://onayas.com"><img src="assets/comic/links/onayas-type.svg" width="138" height="46" alt="Onayas product website"></a>
+</p>
+
+## What I work with
+
+<img src="assets/comic/toolkit.svg" width="100%" alt="My toolkit: Flutter, Dart, Kotlin, LiveKit, Agora, TypeScript, React, Next.js, Node.js, PostgreSQL, Firebase and MySQL.">
 
 <details>
-<summary><b>Can I read your code?</b></summary>
-<br>
+<summary>Tech stack as text</summary>
 
-**[Agora live stream module](https://github.com/ghostmash05/AgoraLiveStream_Flutter)** &nbsp;<code>Flutter</code><br>
-Live streaming for Flutter, for both the broadcaster and the audience. My most starred repository.
-
-**[DaVinci Resolve MCP](https://github.com/ghostmash05/davinci-resolve-mcp)** &nbsp;<code>Python</code><br>
-The scripting API is only in the paid version. So this one looks at the screen, moves the mouse and lets Claude do the editing.
-
-**[ByteVoice Bangla](https://github.com/ghostmash05/bytevoice-bangla-demo)** &nbsp;<code>Python</code> <code>LiveKit</code><br>
-A receptionist that speaks Bangla and books appointments. The clinic in the demo is called Mashrafi’s Dental. It does not exist.
-
-**[GitHub Mini](https://github.com/ghostmash05/github_mini)** &nbsp;<code>Flutter</code><br>
-GitHub on a phone. What you have already opened still works offline.
-
-Still to come: **Wield**, 119 small tools in one app, built to work offline. I plan to open source it. [Everything else is here.](https://github.com/ghostmash05?tab=repositories)
+**Mobile** Flutter · Dart · Kotlin  
+**Real time** LiveKit · Agora  
+**Web** TypeScript · React · Next.js · Node.js  
+**Data** PostgreSQL · Firebase · MySQL
 
 </details>
 
-<details>
-<summary><b>What do you work with?</b></summary>
-<br>
+**What should exist next?** Tell me.
 
-**Mobile** &nbsp;<code>Flutter</code> <code>Dart</code> <code>Kotlin</code><br>
-**Web** &nbsp;<code>TypeScript</code> <code>React</code> <code>Next.js</code> <code>Node.js</code><br>
-**Data** &nbsp;<code>PostgreSQL</code> <code>MySQL</code> <code>Firebase</code><br>
-**Real time** &nbsp;<code>LiveKit</code> <code>Agora</code>
-
-</details>
-
-<details>
-<summary><b>Why ghostmash?</b></summary>
-<br>
-
-Space, time travel and the supernatural fascinate me. At least I am consistent.
-
-</details>
-
-## Your turn
-
-**What annoys you?** [Tell me on X](https://x.com/intent/post?text=%40ghostmash05%20This%20annoys%20me%3A%20). If it annoys me too, I might build it.
-
-[mashrafirahman.tech](https://mashrafirahman.tech) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mashrafi-rahman/) &nbsp;·&nbsp; [X](https://x.com/ghostmash05) &nbsp;·&nbsp; [Instagram](https://www.instagram.com/ghostmash05/) &nbsp;·&nbsp; [mashrafirahman.dev@gmail.com](mailto:mashrafirahman.dev@gmail.com)
+<p>
+  <a href="https://mashrafirahman.tech"><img src="assets/comic/links/portfolio-type.svg" width="165" height="46" alt="Portfolio website"></a>
+  <a href="https://www.linkedin.com/in/mashrafi-rahman/"><img src="assets/comic/links/linkedin-type.svg" width="156" height="46" alt="LinkedIn profile"></a>
+  <a href="https://x.com/ghostmash05"><img src="assets/comic/links/x-type.svg" width="215" height="46" alt="Mashrafi on X"></a>
+  <a href="mailto:mashrafirahman.dev@gmail.com"><img src="assets/comic/links/contact-type.svg" width="147" height="46" alt="Email Mashrafi"></a>
+</p>
