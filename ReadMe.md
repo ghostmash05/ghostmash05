@@ -3,16 +3,16 @@
 I build mobile apps and run two software companies, one in the US and one in Bangladesh. My favorite projects start with a problem that refuses to go away.
 
 <p>
-  <a href="https://mashrafirahman.tech"><img src="assets/comic/links/portfolio-v2.svg" width="165" height="46" alt="Portfolio website"></a>
-  <a href="https://mashrafirahman.tech/Mashrafi-Rahman-CV.pdf"><img src="assets/comic/links/cv-v2.svg" width="110" height="46" alt="Download CV"></a>
-  <a href="https://www.linkedin.com/in/mashrafi-rahman/"><img src="assets/comic/links/linkedin-v2.svg" width="156" height="46" alt="LinkedIn profile"></a>
-  <a href="mailto:mashrafirahman.dev@gmail.com"><img src="assets/comic/links/contact-v2.svg" width="147" height="46" alt="Contact Mashrafi"></a>
+  <a href="https://mashrafirahman.tech"><img src="assets/comic/links/portfolio-type.svg" width="165" height="46" alt="Portfolio website"></a>
+  <a href="https://mashrafirahman.tech/Mashrafi-Rahman-CV.pdf"><img src="assets/comic/links/cv-type.svg" width="110" height="46" alt="Download CV"></a>
+  <a href="https://www.linkedin.com/in/mashrafi-rahman/"><img src="assets/comic/links/linkedin-type.svg" width="156" height="46" alt="LinkedIn profile"></a>
+  <a href="mailto:mashrafirahman.dev@gmail.com"><img src="assets/comic/links/contact-type.svg" width="147" height="46" alt="Contact Mashrafi"></a>
 </p>
 
 <p>
-  <a href="#echoed"><img src="assets/comic/links/jump-echoed-v2.svg" width="178" height="46" alt="Jump to Echoed"></a>
-  <a href="#ship-that-code"><img src="assets/comic/links/jump-ship-v2.svg" width="247" height="46" alt="Jump to Ship That Code"></a>
-  <a href="#quantumbyte-technologies"><img src="assets/comic/links/jump-quantum-v2.svg" width="218" height="46" alt="Jump to QuantumByte"></a>
+  <a href="#echoed"><img src="assets/comic/links/jump-echoed-type.svg" width="178" height="46" alt="Jump to Echoed"></a>
+  <a href="#ship-that-code"><img src="assets/comic/links/jump-ship-type.svg" width="247" height="46" alt="Jump to Ship That Code"></a>
+  <a href="#quantumbyte-technologies"><img src="assets/comic/links/jump-quantum-type.svg" width="218" height="46" alt="Jump to QuantumByte"></a>
 </p>
 
 ## Echoed
@@ -24,9 +24,9 @@ A place for friends to talk and play, without ads. On one night in July 2026, th
 I co-founded Echoed Labs LLC and am the sole developer of its mobile app. I own development, testing and publishing for Android and iOS: **64 screens · 4,000+ automated tests**.
 
 <p>
-  <a href="https://echoed.gg"><img src="assets/comic/links/product-v2.svg" width="147" height="46" alt="Echoed product website"></a>
-  <a href="https://apps.apple.com/us/app/echoed/id6763378687"><img src="assets/comic/links/appstore-v2.svg" width="165" height="46" alt="Echoed on App Store"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.echoed.gg"><img src="assets/comic/links/googleplay-v2.svg" width="184" height="46" alt="Echoed on Google Play"></a>
+  <a href="https://echoed.gg"><img src="assets/comic/links/product-type.svg" width="147" height="46" alt="Echoed product website"></a>
+  <a href="https://apps.apple.com/us/app/echoed/id6763378687"><img src="assets/comic/links/appstore-type.svg" width="165" height="46" alt="Echoed on App Store"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.echoed.gg"><img src="assets/comic/links/googleplay-type.svg" width="184" height="46" alt="Echoed on Google Play"></a>
 </p>
 
 <details>
@@ -35,7 +35,7 @@ I co-founded Echoed Labs LLC and am the sole developer of its mobile app. I own 
 31 July 2026. We were about to sign off when the sign-ups began. Most of those new users came from Russia, a country where we had never marketed. Our resources ran short and I didn't sleep. It is still my favorite night of building software.
 
 <p>
-  <a href="https://x.com/ghostmash05/status/2083471833907830818"><img src="assets/comic/links/post-v2.svg" width="204" height="46" alt="Read the post about Echoed's growth"></a>
+  <a href="https://x.com/ghostmash05/status/2083471833907830818"><img src="assets/comic/links/post-type.svg" width="204" height="46" alt="Read the post about Echoed's growth"></a>
 </p>
 
 </details>
@@ -49,9 +49,9 @@ Instead of following another tutorial, rebuild something real: Redis, Git, a dat
 I'm building the Flutter mobile experience, including the editor and live test results on a phone.
 
 <p>
-  <a href="https://shipthatcode.com"><img src="assets/comic/links/product-v2.svg" width="147" height="46" alt="Ship That Code product website"></a>
-  <a href="https://play.google.com/store/apps/details?id=com.shipthatcode.app"><img src="assets/comic/links/googleplay-v2.svg" width="184" height="46" alt="Ship That Code on Google Play"></a>
-  <a href="https://news.ycombinator.com/item?id=48871973"><img src="assets/comic/links/hacker-news-v2.svg" width="197" height="46" alt="Ship That Code launch on Hacker News"></a>
+  <a href="https://shipthatcode.com"><img src="assets/comic/links/product-type.svg" width="147" height="46" alt="Ship That Code product website"></a>
+  <a href="https://play.google.com/store/apps/details?id=com.shipthatcode.app"><img src="assets/comic/links/googleplay-type.svg" width="184" height="46" alt="Ship That Code on Google Play"></a>
+  <a href="https://news.ycombinator.com/item?id=48871973"><img src="assets/comic/links/hacker-news-type.svg" width="197" height="46" alt="Ship That Code launch on Hacker News"></a>
 </p>
 
 ## QuantumByte Technologies
@@ -61,8 +61,8 @@ I'm building the Flutter mobile experience, including the editor and live test r
 Clients bring problems. I plan the work, lead the company and still write code. I built Onayas's Android payment app using Flutter and Kotlin, and the system our agency uses to manage its own projects.
 
 <p>
-  <a href="https://quantumbytetech.com"><img src="assets/comic/links/company-v2.svg" width="147" height="46" alt="QuantumByte company website"></a>
-  <a href="https://onayas.com"><img src="assets/comic/links/onayas-v2.svg" width="138" height="46" alt="Onayas product website"></a>
+  <a href="https://quantumbytetech.com"><img src="assets/comic/links/company-type.svg" width="147" height="46" alt="QuantumByte company website"></a>
+  <a href="https://onayas.com"><img src="assets/comic/links/onayas-type.svg" width="138" height="46" alt="Onayas product website"></a>
 </p>
 
 ## What I work with
@@ -82,8 +82,8 @@ Clients bring problems. I plan the work, lead the company and still write code. 
 **What should exist next?** Tell me.
 
 <p>
-  <a href="https://mashrafirahman.tech"><img src="assets/comic/links/portfolio-v2.svg" width="165" height="46" alt="Portfolio website"></a>
-  <a href="https://www.linkedin.com/in/mashrafi-rahman/"><img src="assets/comic/links/linkedin-v2.svg" width="156" height="46" alt="LinkedIn profile"></a>
-  <a href="https://x.com/ghostmash05"><img src="assets/comic/links/x-v2.svg" width="215" height="46" alt="Mashrafi on X"></a>
-  <a href="mailto:mashrafirahman.dev@gmail.com"><img src="assets/comic/links/contact-v2.svg" width="147" height="46" alt="Email Mashrafi"></a>
+  <a href="https://mashrafirahman.tech"><img src="assets/comic/links/portfolio-type.svg" width="165" height="46" alt="Portfolio website"></a>
+  <a href="https://www.linkedin.com/in/mashrafi-rahman/"><img src="assets/comic/links/linkedin-type.svg" width="156" height="46" alt="LinkedIn profile"></a>
+  <a href="https://x.com/ghostmash05"><img src="assets/comic/links/x-type.svg" width="215" height="46" alt="Mashrafi on X"></a>
+  <a href="mailto:mashrafirahman.dev@gmail.com"><img src="assets/comic/links/contact-type.svg" width="147" height="46" alt="Email Mashrafi"></a>
 </p>
