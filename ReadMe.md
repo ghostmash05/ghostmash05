@@ -1,14 +1,14 @@
-<a href="https://mashrafirahman.tech">
-  <img src="assets/cinema/opening.svg" width="100%" alt="Mashrafi Rahman, software engineer in Dhaka. His portrait turns into place above dark water. I make software I wish already existed.">
-</a>
+<a href="https://mashrafirahman.tech"><img src="assets/comic/masthead.svg" width="100%" alt="Mashrafi Rahman. Software engineer, Flutter and real-time systems. Ghostmash05. Build, test, ship."></a>
 
 I build mobile apps and run two software companies, one in the US and one in Bangladesh. My favorite projects start with a problem that refuses to go away.
 
-[The full experience ↗](https://mashrafirahman.tech) · [CV ↗](https://mashrafirahman.tech/Mashrafi-Rahman-CV.pdf) · [LinkedIn ↗](https://www.linkedin.com/in/mashrafi-rahman/) · [Contact ↗](mailto:mashrafirahman.dev@gmail.com)
+[Portfolio ↗](https://mashrafirahman.tech) · [CV ↗](https://mashrafirahman.tech/Mashrafi-Rahman-CV.pdf) · [LinkedIn ↗](https://www.linkedin.com/in/mashrafi-rahman/) · [Contact ↗](mailto:mashrafirahman.dev@gmail.com)
+
+[01 / Echoed](#echoed) · [02 / Ship That Code](#ship-that-code) · [03 / QuantumByte](#quantumbyte-technologies)
 
 ## Echoed
 
-<a href="https://echoed.gg"><img src="assets/cinema/echoed.svg" width="100%" alt="Echoed. Pull up a chair. An illuminated screen in a dark room, surrounded by chairs and a chessboard. 20,000+ users across platforms."></a>
+<a href="https://echoed.gg"><img src="assets/comic/echoed.svg" width="100%" alt="Echoed. We were about to sign off, then the internet showed up. Chat, voice, games. 20,000+ users across platforms."></a>
 
 A place for friends to talk and play, without ads. On one night in July 2026, thousands of people arrived and the servers could barely keep up.
 
@@ -27,7 +27,7 @@ I co-founded Echoed Labs LLC and am the sole developer of its mobile app. I own 
 
 ## Ship That Code
 
-<a href="https://shipthatcode.com"><img src="assets/cinema/ship.svg" width="100%" alt="Ship That Code. Start with an empty file. A clock movement assembled from individual gears. 179 courses."></a>
+<a href="https://shipthatcode.com"><img src="assets/comic/ship-that-code.svg" width="100%" alt="Ship That Code. Write, run, repeat. 179 courses on rebuilding real systems."></a>
 
 Instead of following another tutorial, rebuild something real: Redis, Git, a database. Write code, run the tests, and figure out why they fail.
 
@@ -37,7 +37,7 @@ I'm building the Flutter mobile experience, including the editor and live test r
 
 ## QuantumByte Technologies
 
-<a href="https://quantumbytetech.com"><img src="assets/cinema/quantumbyte.svg" width="100%" alt="QuantumByte Technologies. Same planet, different hours. Four illuminated discs reflected in dark water, representing Dhaka, London, New York and Sydney."></a>
+<a href="https://quantumbytetech.com"><img src="assets/comic/quantumbyte.svg" width="100%" alt="QuantumByte Technologies. Same planet, different hours. Building software from Dhaka for clients in Bangladesh, the UK, the US and Australia."></a>
 
 Clients bring problems. I plan the work, lead the company and still write code. I built Onayas's Android payment app using Flutter and Kotlin, and the system our agency uses to manage its own projects.
 
@@ -45,17 +45,18 @@ Clients bring problems. I plan the work, lead the company and still write code. 
 
 ## What I work with
 
+<img src="assets/comic/toolkit.svg" width="100%" alt="My toolkit: Flutter, Dart, Kotlin, LiveKit, Agora, TypeScript, React, Next.js, Node.js, PostgreSQL, Firebase and MySQL.">
+
+<details>
+<summary>Tech stack as text</summary>
+
 **Mobile** Flutter · Dart · Kotlin  
 **Real time** LiveKit · Agora  
 **Web** TypeScript · React · Next.js · Node.js  
 **Data** PostgreSQL · Firebase · MySQL
 
-## So far
+</details>
 
-<a href="https://mashrafirahman.tech/#story"><img src="assets/cinema/filmstrip-reframed.svg" width="100%" alt="Film strip: university CSE Fest in 2023, club leadership in 2024, graduation in 2025, and an empty frame for what comes next."></a>
+**What should exist next?** Tell me.
 
-I studied computer science in Dhaka. I helped run the computing club, designed levels for a multiplayer shooter for my thesis, and graduated in 2025.
-
-I'm interested in the whole problem now: what is worth building, how to make it work, and how to make it matter.
-
-[Website ↗](https://mashrafirahman.tech) · [GitHub ↗](https://github.com/ghostmash05) · [X ↗](https://x.com/ghostmash05) · [Email ↗](mailto:mashrafirahman.dev@gmail.com)
+[Website ↗](https://mashrafirahman.tech) · [LinkedIn ↗](https://www.linkedin.com/in/mashrafi-rahman/) · [X ↗](https://x.com/ghostmash05) · [Email ↗](mailto:mashrafirahman.dev@gmail.com)
