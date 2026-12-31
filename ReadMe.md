@@ -1,4 +1,4 @@
-<a href="https://mashrafirahman.tech"><img src="assets/comic/masthead.svg" width="100%" alt="Mashrafi Rahman. Software engineer, Flutter and real-time systems. Ghostmash05. Build, test, ship."></a>
+<a href="https://mashrafirahman.tech"><img src="assets/comic/masthead-portrait.svg" width="100%" alt="Mashrafi Rahman. Illustrated comic-print portrait. Software engineer, Flutter and real-time systems. Ghostmash05. Build, test, ship."></a>
 
 I build mobile apps and run two software companies, one in the US and one in Bangladesh. My favorite projects start with a problem that refuses to go away.
 
